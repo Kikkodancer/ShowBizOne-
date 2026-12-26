@@ -16,12 +16,12 @@
   </script>
 
   <meta name="google-site-verification" content="EnNnoxgE7tYm5Gmtmrv-rF7qP68eARMDYAlnbuHPml4" />
-  <meta name="description" content="ShowBiz One - Creiamo spettacoli, eventi e performance uniche. La nostra missione? Far vivere emozioni.">
+  <meta name="description" content="ShowBiz One - Entertainment professionale, produzioni artistiche, team management, hospitality e wellness per hotel e resort.">
   <meta name="keywords" content="showbizone, spettacoli, eventi, dinner show, performer, luci, suoni, effetti speciali">
   <meta name="robots" content="index, follow">
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ShowBiz One | Servizi per lo Spettacolo</title>
+  <title>ShowBizOne | Entertainment, Hospitality &amp; Wellness</title>
   <meta name="theme-color" content="#0a0a0a" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -259,6 +259,21 @@
     from{opacity:0;transform:scale(0.98)}
     to{opacity:1;transform:scale(1)}
   }
+
+  /* Divisioni ShowBizOne */
+  .division-nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px auto 0}
+  .division-nav a{border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:12px 20px;font-weight:700;color:#fff;background:rgba(255,255,255,.06)}
+  .division-nav a:last-child{background:#cbb184;color:#142d2b;border-color:#cbb184}
+  .division-nav a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .hospitality-promo{background:#142d2b;color:#f5f0e5;padding:46px 0;border-top:1px solid #cbb184;border-bottom:1px solid #cbb184}
+  .hospitality-promo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+  .hospitality-promo img{width:100%;height:280px;object-fit:cover;border-radius:8px}
+  .hospitality-promo h2{color:#f5f0e5;font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.15;margin:10px 0}
+  .hospitality-promo p{color:#e0e6dc;line-height:1.65}
+  .hospitality-promo .promo-link{display:inline-block;background:#cbb184;color:#142d2b;padding:12px 20px;border-radius:6px;font-weight:700;margin:5px 8px 0 0}
+  .hospitality-promo .promo-secondary{color:#f5f0e5;text-decoration:underline;display:inline-block;padding:10px 0}
+  @media(max-width:700px){.hospitality-promo .wrap{grid-template-columns:1fr}.hospitality-promo img{height:220px}.hero{padding-top:48px}.division-nav a{width:100%;max-width:330px}}
+  @media(prefers-reduced-motion:reduce){.cta-button,.brand-logo{animation:none}}
   </style>
 </head>
 
@@ -280,8 +295,20 @@
       Un team di professionisti dello spettacolo che unisce competenza tecnica e creatività artistica
       per dare vita a show di livello internazionale.
     </p>
+    <nav class="division-nav" aria-label="Divisioni ShowBizOne"><a href="#shows">Entertainment</a><a href="hospitality/">Hospitality &amp; Wellness</a></nav>
   </div>
 </header>
+
+<section class="hospitality-promo" aria-labelledby="hospitality-heading">
+  <div class="wrap">
+    <img src="hospitality/assets/resort.webp" alt="Piscina e architettura di un resort boutique, immagine illustrativa" loading="eager" width="1360" height="907">
+    <div><p style="color:#cbb184;font-weight:700;letter-spacing:1px;margin:0">HOSPITALITY &amp; WELLNESS</p>
+      <h2 id="hospitality-heading">Kikko &amp; Sabrina.<br>Due competenze, una visione.</h2>
+      <p>Team management, guest experience e wellness per resort, hotel e villaggi premium. Scopri la nostra proposta per la direzione e la proprietà.</p>
+      <a class="promo-link" href="hospitality/">Scopri la divisione</a> <a class="promo-secondary" href="hospitality/en/">English</a>
+    </div>
+  </div>
+</section>
 
 <!-- EFFETTI SPECIALI -->
 <section class="fx-section" id="fx">
@@ -416,7 +443,7 @@
     </p>
 
     <p>📧 <a href="mailto:info@showbizone.it">info@showbizone.it</a></p>
-    <p class="copy">© 2025 ShowBiz One — Tutti i diritti riservati</p>
+    <p class="copy">© 2026 ShowBiz One — Tutti i diritti riservati</p>
   </div>
 </footer>
 
