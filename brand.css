@@ -7,3 +7,6 @@
 .home-hero .division-secondary{background:var(--surface)}
 .home-hero .intro strong{color:var(--text);font-weight:650}
 @media(max-width:620px){.home-hero .division-grid{grid-template-columns:1fr}.home-hero .division-feature img,.home-hero .division-secondary img{height:215px}}
+
+/* Compact portrait cards: keep faces visible at every viewport. */
+#duo .profile{display:block;min-height:0}#duo .profile-body{padding:clamp(20px,3vw,30px)}#duo .profile-heading{display:grid;grid-template-columns:clamp(88px,12vw,124px) minmax(0,1fr);align-items:center;gap:18px;margin-bottom:20px}#duo .profile-portrait{display:block;width:100%;height:auto;min-height:0;aspect-ratio:4/5;object-fit:contain;object-position:center;background:#101018;border:1px solid var(--line);border-radius:12px}#duo .profile-heading h3{margin:0;overflow-wrap:break-word}#duo .profile-body p:not(.eyebrow){font-size:.92rem}#duo .profile-body ul{font-size:.86rem}#duo .cv-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}#duo .cv-actions .button{width:100%;padding:10px 8px;min-height:44px;font-size:.81rem}@media(max-width:350px){#duo .cv-actions{grid-template-columns:1fr}#duo .profile-heading{gap:12px}}
