@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const ID = 'G-3F8YZLKCKS';
+  const ID = 'G-YS1GNH3RCQ';
   // Cloudflare Web Analytics: set the verified site beacon token after dashboard setup.
   const CF_TOKEN = '';
   const KEY = 'sbo_analytics_consent_v1', MAX_AGE = 180 * 86400000;
