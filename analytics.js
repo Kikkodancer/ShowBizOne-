@@ -57,11 +57,10 @@
     window.gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
     window.gtag('consent','update',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
     window.gtag('js',new Date());
-    window.gtag('config',ID,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:safeLocation(),page_referrer:safeReferrer()});
+    window.gtag('config',ID,{send_page_view:true,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:safeLocation(),page_referrer:safeReferrer(),site_section:section,site_language:en?'en':'it'});
     const tag = document.createElement('script');
     tag.async = true; tag.src = 'https://www.googletagmanager.com/gtag/js?id='+ID;
     document.head.appendChild(tag);
-    event('page_view',{page_location:safeLocation(),page_referrer:safeReferrer()});
     if (section==='hospitality') event('hospitality_view');
     if (/^[a-f0-9]{32}$/i.test(CF_TOKEN)) {
       const beacon=document.createElement('script'); beacon.defer=true;
