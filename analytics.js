@@ -91,7 +91,7 @@
     const file = url.pathname.split('/').pop() || '';
     const match = /^(Kikko_Alfeo|Sabrina_Albano)_Resort_2027_(IT|EN)\.pdf$/i.exec(file);
     if (match) return ['cv_download_click',{cv_profile:match[1].toLowerCase(),cv_language:match[2].toLowerCase()}];
-    if (/^brochure\.pdf$/i.test(file)) return ['brochure_download_click',{}];
+    if (/^brochure\.pdf$/i.test(file)) return [a.hasAttribute('download')?'brochure_download_click':'brochure_view_click',{}];
     if (section==='main' && url.pathname.startsWith('/hospitality/')) return ['hospitality_open_click',{}];
     return null;
   }
